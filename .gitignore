@@ -1,0 +1,61 @@
+/node_modules
+/.parcel-cache
+/dist
+Test.md
+
+
+const json = await fetch("API");
+const data = await json;
+
+const res = cards[1].card.card.gridElements.infoWithStyle.
+restaurants;
+
+res[0].info
+res[1].info
+res[2].info
+
+
+UI layer - frontend
+data layer - backend
+
+
+
+const restaurants=[
+{
+    "info": {
+      "id": "18517",
+      "name": "Wow! Momo",
+      "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2025/6/30/179f0d28-ed69-4ae8-a951-c05912c1c395_18517.jpg",
+      "locality": "Logix City Centre",
+      "areaName": "Golf Course",
+      "costForTwo": "₹300 for two",
+      "cuisines": [
+        "Momos",
+        "Chinese",
+        "fastfood",
+        "Asian",
+        "Beverages"
+      ],
+      "avgRating": 4.1,
+      "parentId": "1776",
+      "avgRatingString": "4.1",
+      "totalRatingsString": "6.6K+",
+      "sla": {
+        "deliveryTime": 31,
+
+      }
+    }
+  }
+]
+{restaurants.map((restaurant, index) => <RestaurantCard key={index} res={restaurant} />)}
+
+https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/
+RX_THUMBNAIL/IMAGES/VENDOR/2025/8/14/7158cf9a-0a26-43a3-b0c1-690b6bf5b3d7_45512.JPG
+
+https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/
+RX_THUMBNAIL/IMAGES/VENDOR/2025/4/24/5ce15af6-3ad1-4e76-8618-10d9133efdcb_642801.JPG
+
+
+react need keys to uniquely identify items
+
+Never use index as keys
