@@ -16,7 +16,9 @@ const Body = () => {
 
   const fetchData = async () => {
     // const data = await fetch(FETCH_API);
-  const data = await fetch("http://localhost:5000/api/restaurants")
+    // const data = await fetch("http://localhost:5000/api/restaurants")
+
+    const data = await fetch("https://food-app-backend-cq8d.onrender.com/api/restaurants");
 
     const json = await data.json();
     const restaurantsData = json?.data?.cards.find((c) => c?.card?.card?.gridElements?.infoWithStyle?.restaurants)?.card?.card?.gridElements?.infoWithStyle?.restaurants || [];

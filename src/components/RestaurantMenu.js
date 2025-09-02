@@ -15,8 +15,11 @@ const RestaurantMenu = () => {
 
     const fetchMenu = async () => {
         // const data = await fetch(MENU_API + resId);
-        const data = await fetch(`http://localhost:5000/api/menu/${resId}`)
+        // const data = await fetch(`http://localhost:5000/api/menu/${resId}`)
 
+
+        // Menu
+        const data = await fetch(`https://food-app-backend-cq8d.onrender.com/api/menu/${resId}`);
         const json = await data.json();
         console.log(json);
         setresinfo(json);
